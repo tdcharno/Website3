@@ -1,164 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tim Charnot | Aerospace Engineering Portfolio</title>
-    <link rel="stylesheet" href="style3.css">
-    <style>
-        /* Basic inline styling for demonstration */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-            background-color: #f5f5f5;
-            color: #333;
-        }
-
-        header {
-            background-color: #003366;
-            color: #fff;
-            text-align: center;
-            padding: 2rem 1rem;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-
-        header p {
-            margin: 0.5rem 0 0;
-            font-size: 1.2rem;
-        }
-
-        section {
-            padding: 2rem 1rem;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .about img.intro-img {
-            max-width: 300px;
-            width: 100%;
-            height: auto;
-            display: block;
-            margin-top: 1rem;
-            border-radius: 8px;
-        }
-
-        .projects .project-card {
-            background-color: #fff;
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-        }
-
-        .projects h2, .about h2 {
-            color: #003366;
-        }
-
-        .project-button {
-            display: inline-block;
-            margin-top: 1rem;
-            padding: 0.5rem 1rem;
-            background-color: #003366;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 4px;
-            transition: background-color 0.3s ease;
-        }
-
-        .project-button:hover {
-            background-color: #0055aa;
-        }
-
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            background-color: #003366;
-            color: #fff;
-            margin-top: 2rem;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tim Charnot — NC State aerospace engineering portfolio featuring flight controls, VTOL aircraft dynamics, MATLAB and Simulink.">
+<title>Tim Charnot | Aerospace &amp; Flight Controls Engineering</title>
+<link rel="stylesheet" href="style3.css">
 </head>
-
 <body>
-
-<header>
-    <h1>Tim Charnot</h1>
-    <p> Senior in Aerospace Engineering | NC State University</p>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">TC<span>.</span> <span class="brand-name">Tim Charnot</span></a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a></nav>
+  </div>
 </header>
-
-<section class="about">
-    <h2>About Me</h2>
-
-    <p>
-        I am currently a senior studying Aerospace Engineering at NC State University.
-        I am actively seeking a full time opportunity and I am very passionate about helping
-        innovate within the aerospace industry. My interests include flight controls,
-        autonomous systems, and structural design. I am excited to contribute to the
-        next generation of aerospace technology.
-    </p>
-
-    <!-- Centered Image -->
-    <img src="IMG_3521.jpeg" alt="Tim Charnot" class="intro-img">
+<main id="top">
+<section class="hero wrap" id="about">
+  <div>
+    <p class="eyebrow"><span class="dot"></span> NC State University · Aerospace Engineering</p>
+    <h1>Engineering flight.<br><em>Designing control.</em></h1>
+    <p class="intro">I'm Tim Charnot, an aerospace engineering senior with a focus on flight dynamics, autonomous systems, and model-based control design.</p>
+    <p class="secondary">Project Manager and Stability &amp; Controls Lead for Team Horizon, developing a four-tiltrotor aircraft for infrastructure inspection.</p>
+    <div class="actions"><a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="button outline" href="assets/horizon-flight-controls.pdf" target="_blank" rel="noopener">Controls portfolio (PDF) ↗</a></div>
+  </div>
+  <div class="portrait"><img src="assets/tim.webp" alt="Tim Charnot"><p>Tim Charnot <span>Raleigh, NC · NC State</span></p></div>
 </section>
-
-<section class="projects">
-    <h2>Projects</h2>
-
-    <!-- Project 1 -->
-    <div class="project-card">
-        <h3>Autonomous Drone Control Design</h3>
-        <p>
-            Designing an autonomous controller for a Flame Wheel 450 drone using
-            Simulink and PID control methods. The system integrates a cascaded PID controller
-            to take the drone to a set location based on its input desired location.
-            
-        </p>
-
-        <a href="Cascaded_PID_Controller_Portfolio_2.pdf" target="_blank" class="project-button">
-            View Full Project (PDF)
-        </a>
+<section class="project-section" id="projects">
+<div class="wrap">
+  <div class="section-heading"><div><p class="eyebrow">01 / Selected work</p><h2>Engineering projects</h2></div><p>Design, simulation, and quantitative verification.</p></div>
+  <article class="featured">
+    <div class="feature-image"><img src="assets/horizon-aircraft.webp" alt="Team Horizon four-tiltrotor aircraft exploded assembly rendering"><span class="image-label">TEAM HORIZON / AIRCRAFT DESIGN</span></div>
+    <div class="feature-copy">
+      <p class="eyebrow">Featured · Senior design · 2026</p>
+      <h3>Horizon — VTOL Flight Controls</h3>
+      <p>Developed a nonlinear aircraft model and gain-scheduled full-state LQR controller for hover, cruise, and transition. Evaluated trim, stability modes, actuator dynamics, and closed-loop robustness.</p>
+      <div class="metrics"><div><strong>23</strong><span>Feedback states</span></div><div><strong>11</strong><span>Actuators</span></div><div><strong>30/30</strong><span>Locally stable points</span></div></div>
+      <div class="tags"><span>MATLAB</span><span>Simulink</span><span>LQR</span><span>AVL</span><span>ANSYS</span></div>
+      <a class="button" href="assets/horizon-flight-controls.pdf" target="_blank" rel="noopener">View technical portfolio ↗</a>
+      <p class="note">Results are simulation-based; physical aircraft validation is pending.</p>
     </div>
-
-      <div class="project-card">
-        <h3>   Image Classification Task </h3>
-        <p>
-            Conducted a classification task on the Cifar-100 dataset to separate photos of different
-            objects/animals into classes and superclasses. My partner and I used a Feed Forward Neural Network in 
-            MATLAB to do this task. We discuss the effectiveness of the FFNN and other posibilities.
-        </p>
-
-        <a href="326FinalProject.pdf" target="_blank" class="project-button">
-            View Full Project (PDF)
-        </a>
-    </div>
-
-
-    <!-- Project 3 -->
-    <div class="project-card">
-        <h3>Stiffened Aluminum Panel Structural Analysis</h3>
-        <p>
-            Conducted analytical and numerical analysis of a stiffener-reinforced
-            aluminum panel subjected to a 3000 lb compressive load. Used Needham
-            and Gerard methods to determine rivet spacing and validated results
-            through SolidWorks simulation and experimental strain testing.
-        </p>
-
-        <a href="Project.pdf" target="_blank" class="project-button">
-            View Full Project (PDF)
-        </a>
-    </div>
-
+    <div class="evidence"><figure><img src="assets/horizon-simulink.webp" alt="Actual nonlinear Simulink model architecture"><figcaption>Nonlinear Simulink architecture</figcaption></figure><figure><img src="assets/horizon-braking.webp" alt="Simulated braking trajectory and altitude tracking plots"><figcaption>50-to-zero-ft/s braking simulation</figcaption></figure></div>
+  </article>
+  <div class="project-grid">
+    <article class="project-card"><p class="eyebrow">02 / Autonomous systems</p><h3>Autonomous Drone Control</h3><p>Designed a cascaded PID controller in Simulink for a Flame Wheel 450 drone to track commanded position.</p><div class="tags"><span>Simulink</span><span>PID</span><span>Feedback control</span></div><a class="project-link" href="Cascaded_PID_Controller_Portfolio_2.pdf" target="_blank" rel="noopener">View project PDF ↗</a></article>
+    <article class="project-card"><p class="eyebrow">03 / Machine learning</p><h3>Image Classification</h3><p>Collaborated on CIFAR-100 image classification using a feedforward neural network in MATLAB, evaluating class and superclass classification performance.</p><div class="tags"><span>MATLAB</span><span>Neural networks</span><span>Data analysis</span></div><a class="project-link" href="326FinalProject.pdf" target="_blank" rel="noopener">View project PDF ↗</a></article>
+  </div>
+</div>
 </section>
-
-<footer>
-    <p>© 2026 Tim Charnot | NC State Aerospace Engineering</p>
-</footer>
-
+<section class="wrap skill-section" id="skills"><p class="eyebrow">02 / Technical capabilities</p><h2>Engineering toolkit</h2><div class="skill-grid">
+<article><h3>Flight dynamics &amp; controls</h3><p>6-DOF dynamics, state-space models, trim, LQR, PID, gain scheduling, stability and robustness.</p></article>
+<article><h3>Modeling &amp; simulation</h3><p>MATLAB, Simulink, numerical linearization, RK4 integration, aerodynamic lookup tables.</p></article>
+<article><h3>Aerodynamics &amp; verification</h3><p>AVL, ANSYS, control authority studies, actuator limits, model correlation and test planning.</p></article>
+<article><h3>Technical leadership</h3><p>Project management, design reviews, requirements traceability and cross-subsystem coordination.</p></article>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>Tim Charnot</strong><p>Aerospace Engineering · NC State University</p></div><a href="https://github.com/tdcharno" target="_blank" rel="noopener">GitHub ↗</a><small>© 2026 Tim Charnot</small></div></footer>
 </body>
-</html>style
+</html>
